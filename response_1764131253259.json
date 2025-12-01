@@ -1,0 +1,193 @@
+{
+  "specs": [
+    {
+      "name": "AWS Resources by Regions",
+      "description": "AWS Resources by Regions",
+      "rootAdapterKindKey": "AmazonAWSAdapter",
+      "rootResourceKindKey": "Region",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSAN and Storage Devices",
+      "description": "(DEPRECATED) vSAN Core Services and Hardware",
+      "rootAdapterKindKey": "VirtualAndPhysicalSANAdapter",
+      "rootResourceKindKey": "VirtualSANDCCluster",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Custom Datacenters",
+      "description": "Navigation for Custom Datacenters",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "CustomDatacenter",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "AWS Stack",
+      "description": "AWS Stack Resources",
+      "rootAdapterKindKey": "AmazonAWSAdapter",
+      "rootResourceKindKey": "aws_stack",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Application Dependency",
+      "description": "Enables Application dependency View",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "VirtualMachine",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSphere Hosts and Clusters",
+      "description": "Enables view of resources imported from vCenter like Clusters, Hosts, VMs and ResourcePools",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "vSphere World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSphere Storage",
+      "description": "Enables view of storage resources imported from vCenter like Datastores and Datastore Clusters",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "vSphere World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "VCF Networking",
+      "description": "VCF Networking",
+      "rootAdapterKindKey": "VcfAdapter",
+      "rootResourceKindKey": "VCFWorld",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "NSX Connectivity",
+      "description": "NSX Inventory View based on Connectivity",
+      "rootAdapterKindKey": "NSXTAdapter",
+      "rootResourceKindKey": "NSXT World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "AdaptersInternal",
+      "description": "Filters resources by adapter kind or instance. Aimed for object definitions of adapter users",
+      "rootAdapterKindKey": "?",
+      "rootResourceKindKey": "",
+      "adapterInstanceAssociation": true
+    },
+    {
+      "name": "Replications World",
+      "description": "Replications world",
+      "rootAdapterKindKey": "VrAdapter",
+      "rootResourceKindKey": "VRMS World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSAN Topology",
+      "description": "vSAN Topology",
+      "rootAdapterKindKey": "VirtualAndPhysicalSANAdapter",
+      "rootResourceKindKey": "VirtualAndPhysicalSANAdapter Instance",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSphere Networking",
+      "description": "View the vSphere distributed switches",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "vSphere World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "VCF Storage",
+      "description": "VCF Storage",
+      "rootAdapterKindKey": "VcfAdapter",
+      "rootResourceKindKey": "VCFWorld",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Custom Groups",
+      "description": "Enables view of custom groups and resources under them",
+      "rootAdapterKindKey": "?",
+      "rootResourceKindKey": "?",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Adapters",
+      "description": "Filters resources by adapter kind or instance",
+      "rootAdapterKindKey": "?",
+      "rootResourceKindKey": "",
+      "adapterInstanceAssociation": true
+    },
+    {
+      "name": "NSX-T Overview",
+      "description": "NSX Inventory View based on Object Hierarchy",
+      "rootAdapterKindKey": "NSXTAdapter",
+      "rootResourceKindKey": "NSXT World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vSAN Storage",
+      "description": "The view for vSAN Storage Infrastructure",
+      "rootAdapterKindKey": "VirtualAndPhysicalSANAdapter",
+      "rootResourceKindKey": "vSAN World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "K8s-Infrastructure",
+      "description": "View the Kubernetes Infrastructure",
+      "rootAdapterKindKey": "SupervisorAdapter",
+      "rootResourceKindKey": "SupervisorWorld",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Virtual Machines World",
+      "description": "Virtual machines world",
+      "rootAdapterKindKey": "VrAdapter",
+      "rootResourceKindKey": "VRMS World",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "VM Dependency",
+      "description": "Enables VM dependency View",
+      "rootAdapterKindKey": "VMWARE",
+      "rootResourceKindKey": "VirtualMachine",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "K8s-Application",
+      "description": "View the Kubernetes Applications",
+      "rootAdapterKindKey": "SupervisorAdapter",
+      "rootResourceKindKey": "SupervisorWorld",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Vcf Hosts and Clusters",
+      "description": "VCF Hosts and Clusters",
+      "rootAdapterKindKey": "VcfAdapter",
+      "rootResourceKindKey": "VCFWorld",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Service Type",
+      "description": "Shows the different service types discovered in the environment",
+      "rootAdapterKindKey": "APPLICATIONDISCOVERY",
+      "rootResourceKindKey": "ServiceType",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "Applications",
+      "description": "Enables view of business applications and resources under them",
+      "rootAdapterKindKey": "Container",
+      "rootResourceKindKey": "BusinessService",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "vC Ops Clusters",
+      "description": "All VMware Cloud Foundation Operations Cluster Objects",
+      "rootAdapterKindKey": "vCenter Operations Adapter",
+      "rootResourceKindKey": "vC-Ops-Cluster",
+      "adapterInstanceAssociation": false
+    },
+    {
+      "name": "AWS Resources by Account",
+      "description": "AWS Resources by Account",
+      "rootAdapterKindKey": "AmazonAWSAdapter",
+      "rootResourceKindKey": "AmazonAWSAdapter Instance",
+      "adapterInstanceAssociation": false
+    }
+  ]
+}
